@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Ghost in the Ship: What the Ghostwriter conjecture would mean for the mind and the body, told as one story and set beside the old ones"
+type: dataset
+authors:
+  - family-names: Leonhard
+    given-names: Robert Donald
+date-released: 2026-12-22
+url: "https://github.com/rdleonhard/ghost-in-the-ship"
+repository-code: "https://github.com/rdleonhard/ghost-in-the-ship"
+abstract: "A companion to the Ghostwriter conjecture, which is untested. It assumes the conjecture and asks what follows for the mind and the body, tells the seven-stage sequence of the biology papers as a single story from the first cell to the Moon landing, and sets the conjecture's concepts beside myths and scriptures. It is a thought experiment and a reading, and it offers no evidence of its own. The arguments, sources and objections are in the six biology repositories it links to."
+keywords:
+  - philosophy of mind
+  - mind-body problem
+  - symbiosis
+  - comparative mythology
+  - conjecture
+  - open science
+preferred-citation:
+  type: unpublished
+  title: "The Ghost in the Ship"
+  authors:
+    - family-names: Leonhard
+      given-names: Robert Donald
+  year: 2026
+  month: 12
+  url: "https://github.com/rdleonhard/ghost-in-the-ship"
+  notes: "Working draft, 22 December 2026. Drafted by Claude in the author's voice at his direction."

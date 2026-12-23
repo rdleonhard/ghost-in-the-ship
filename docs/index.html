@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ghost in the Ship</title>
+<meta name="description" content="The story of a bacterium that built a ship that built a rocket and landed on the moon. A thought experiment on Leonhard's conjecture, which is untested.">
+<style>
+:root{--bg:#070912;--panel:#0e1222;--line:#262b40;--ink:#ece7d8;--ink2:#b4b9cc;--gold:#f3d27a;--red:#d1404a;--deep:#8f1424}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.label{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+header img{display:block;width:100%;height:auto}
+.notice{border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--panel);padding:16px 20px;margin:28px 0 0;font-size:16px;color:var(--ink2)}
+.notice strong{color:var(--ink)}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,4.6vw,44px);line-height:1.15;margin:10px 0 22px;font-weight:400;text-wrap:balance}
+p{margin:0 0 16px;max-width:66ch}
+.big{font-size:clamp(22px,3.2vw,30px);line-height:1.35;max-width:30ch;color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--line);padding:22px}
+.card h3{margin:6px 0 8px;font-size:23px;font-weight:400}
+.card p{font-size:16.5px;color:var(--ink2);margin:0}
+ol.voyage{list-style:none;margin:30px 0 0;padding:0;border-left:2px solid var(--line)}
+ol.voyage li{position:relative;padding:0 0 26px 26px}
+ol.voyage li::before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+ol.voyage li.red::before{background:var(--red)}
+ol.voyage li.moon::before{background:#efe9d2;box-shadow:0 0 0 5px rgba(239,233,210,.15)}
+ol.voyage .when{font-family:Helvetica,Arial,sans-serif;font-size:12.5px;letter-spacing:.08em;color:var(--ink2);text-transform:uppercase}
+ol.voyage h3{margin:2px 0 4px;font-size:23px;font-weight:400}
+ol.voyage p{font-size:16.5px;color:var(--ink2);margin:0}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:28px}
+.pair{background:var(--panel);border:1px solid var(--line);padding:18px 20px}
+.pair .a{color:var(--ink);font-size:18px}
+.pair .b{color:var(--gold);font-style:italic;font-size:17px;margin-top:6px}
+.pair .b::before{content:"↔ ";font-style:normal;color:var(--ink2)}
+ol.dies{padding-left:22px;max-width:66ch}
+ol.dies li{margin-bottom:12px}
+blockquote{margin:26px 0 0;padding:0 0 0 20px;border-left:3px solid var(--red);font-size:clamp(20px,2.8vw,26px);line-height:1.4;font-style:italic;max-width:34ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{font-family:Helvetica,Arial,sans-serif;font-size:14px;letter-spacing:.04em;text-decoration:none;color:var(--bg);background:var(--gold);padding:11px 18px;border-radius:3px}
+.btn.alt{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+table{width:100%;border-collapse:collapse;margin-top:22px;font-size:16px}
+td,th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:400}
+.scroll{overflow-x:auto}
+footer{padding:44px 0 70px;color:var(--ink2);font-size:15.5px}
+footer p{max-width:74ch}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/banner.svg" alt="A small ship on a red sea at night. Inside its hull a single rod-shaped cell glows. A dotted path rises from the ship to the moon.">
+</header>
+<div class="wrap">
+  <div class="notice"><strong>This rests on a conjecture that has not been tested.</strong> Leonhard's conjecture is neither proven nor disproven. This page assumes it and asks what follows. It is a thought experiment and a reading, and it offers no evidence of its own.</div>
+
+  <section>
+    <div class="label">The idea</div>
+    <h2>There really are two of us in here.</h2>
+    <p class="big">One is a colony of cells. The other is the lineage that built it.</p>
+    <p>Philosophers have reported for three thousand years that a person seems to be two things: a body, and someone looking out of it. Leonhard's conjecture says complex life is a ship built by the bacteria it carries. If that is true, the report was accurate, and both of the two are made of ordinary matter.</p>
+    <div class="two">
+      <div class="card"><div class="label">From the body's point of view</div><h3>We are the ship.</h3><p>A colony of cells, each chained to its post. Marvellous equipment, and equipment.</p></div>
+      <div class="card"><div class="label">From the mind's point of view</div><h3>We are the one who sails it.</h3><p>A lineage handed from mother to child without a break since before there were animals.</p></div>
+    </div>
+    <div class="btns"><a class="btn" href="https://github.com/rdleonhard/ghost-in-the-ship/blob/main/the-ghost-in-the-ship.md">Read the essay</a><a class="btn alt" href="https://github.com/rdleonhard/ghost-in-the-ship">The repository</a></div>
+  </section>
+
+  <section>
+    <div class="label">The voyage</div>
+    <h2>A bacterium built a ship. The ship built a rocket. The rocket landed on the Moon.</h2>
+    <p>Each stop is argued, with the objections printed beside it, in a paper of its own.</p>
+    <ol class="voyage">
+      <li><div class="when">About 4 billion years ago</div><h3>Alone</h3><p>One kind of life, small, numerous, and in the habit of handing each other tools.</p></li>
+      <li><div class="when">The first passenger</div><h3><a href="https://github.com/rdleonhard/ghostwriter-conjecture">The Ghostwriter conjecture</a></h3><p>A cell that can evolve alone. A colony of them that cannot.</p></li>
+      <li><div class="when">About 2.1 billion</div><h3><a href="https://github.com/rdleonhard/great-tumor">The Great Tumor</a></h3><p>Cells that fail to separate. A mesh with no organs and no future.</p></li>
+      <li><div class="when">To 2.02 billion</div><h3><a href="https://github.com/rdleonhard/great-flourishing">The Great Flourishing</a></h3><p>The largest meal ever laid on a table, and then the table empties.</p></li>
+      <li><div class="when">The split</div><h3><a href="https://github.com/rdleonhard/jelly-trees">The Jelly Trees and the Algae</a></h3><p>The crews leave with pieces of the Tumor. A crew now has a hull.</p></li>
+      <li class="red"><div class="when">Before 1.05 billion, to 635 million</div><h3><a href="https://github.com/rdleonhard/red-dread">The Red Dread</a></h3><p>One alga turns red and its crew turns to poison. Two freezes. Sleep.</p></li>
+      <li class="red"><div class="when">Before 555 million</div><h3><a href="https://github.com/rdleonhard/after-the-red-dread">The Alchemist</a></h3><p>Something small comes up from below, attaches to the Dread, and eats it.</p></li>
+      <li><div class="when">From 539 million</div><h3>The hulls take shape</h3><p>A gut, a shield, eyes that see red, and a walled room for the engineer.</p></li>
+      <li><div class="when">Lately</div><h3>The ship learns to talk</h3><p>Fire, words, writing, law. Tricks written down and handed sideways to strangers.</p></li>
+      <li class="moon"><div class="when">20 July 1969</div><h3>The Moon</h3><p>They quarantined the crew for three weeks in case they had brought back a microbe. Nobody asked who had taken the ship there.</p></li>
+    </ol>
+    <div class="btns"><a class="btn" href="https://github.com/rdleonhard/ghost-in-the-ship/blob/main/the-voyage.md">Read the whole story</a></div>
+  </section>
+
+  <section>
+    <div class="label">The old stories</div>
+    <h2>If the engineer is the one telling the stories, what stories would it tell?</h2>
+    <p>It went into a ship, crossed deadly water, ate something it should not have, was torn apart and came back. A parallel is not evidence. This is a reading.</p>
+    <div class="pairs">
+      <div class="pair"><div class="a">The Alchemist goes to the Dread and comes back changed</div><div class="b">Orpheus goes down to Hades</div></div>
+      <div class="pair"><div class="a">A living thing taken inside a larger body, still in there</div><div class="b">Dionysus eaten by the Titans</div></div>
+      <div class="pair"><div class="a">The Red Dread</div><div class="b">Leviathan, and the red sea of weed</div></div>
+      <div class="pair"><div class="a">The red flag that means stop</div><div class="b">Blood on the doorposts</div></div>
+      <div class="pair"><div class="a">The first great body, torn up and built on</div><div class="b">Ymir, Purusha, Tiamat</div></div>
+      <div class="pair"><div class="a">A hull that carries its crew through two freezes</div><div class="b">The ark, two by two</div></div>
+      <div class="pair"><div class="a">The engineer's room, behind bone and a barrier</div><div class="b">The Holy of Holies, behind the veil</div></div>
+      <div class="pair"><div class="a">The engineer writes itself into the body</div><div class="b">The Word became flesh</div></div>
+      <div class="pair"><div class="a">The voice that says approach or avoid</div><div class="b">The daimon of Socrates</div></div>
+      <div class="pair"><div class="a">The Eating, and the dark we return to each day</div><div class="b">Persephone and the red seeds</div></div>
+      <div class="pair"><div class="a">Survival of the Defenseless</div><div class="b">The meek inherit the earth</div></div>
+      <div class="pair"><div class="a">The rocket</div><div class="b">Apollo</div></div>
+    </div>
+    <div class="btns"><a class="btn" href="https://github.com/rdleonhard/ghost-in-the-ship/blob/main/the-old-stories.md">All twenty-nine, and how to read them</a></div>
+  </section>
+
+  <section>
+    <div class="label">How this dies</div>
+    <h2>An account of the mind that cannot be wrong is a sermon.</h2>
+    <ol class="dies">
+      <li><strong>The engineer has an address.</strong> The author's guess is the hippocampus, near the centre. If the chamber is empty in every animal examined, this is finished.</li>
+      <li><strong>The engineer is inherited.</strong> It has to turn up in the egg or travel with the sperm, as the same line in parent and child.</li>
+      <li><strong>The engineer matters.</strong> Remove it, and something specific must go missing.</li>
+    </ol>
+    <p>None of the three has been tested.</p>
+    <blockquote>I want my model to die so I can move on to other things, or survive so that I may move on to other things.</blockquote>
+  </section>
+</div>
+<footer><div class="wrap">
+  <p>Robert Donald Leonhard, J.D., LL.M. · 22 December 2026</p>
+  <p>The texts were drafted by Claude, an AI model made by Anthropic, in the author's voice and at his direction. The conjecture and its terms are his.</p>
+  <p><strong style="color:var(--ink)">Claude does not endorse or believe this model.</strong> At the author's request its objections are left out here so the idea can be stated at full strength. They are printed beside each claim in the <a href="https://github.com/rdleonhard/ghostwriter-conjecture">Ghostwriter conjecture</a> and the five papers that follow it.</p>
+</div></footer>
+</body>
+</html>
