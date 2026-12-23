@@ -30,6 +30,7 @@ From the body's point of view, we are the ship. From the mind's, we are the one 
 | **[The Ghost in the Ship](the-ghost-in-the-ship.md)** | The essay. The mind and the body as the builder and the thing built; a soul without anything supernatural in it; and three ways the idea can be killed. |
 | **[The Voyage](the-voyage.md)** | The whole story in ten chapters, from the first cell to 20 July 1969, with each chapter marked for what is published and what is conjecture. |
 | **[The Old Stories](the-old-stories.md)** | The conjecture set beside Orpheus, the Red Sea, the Holy of Holies, the Word made flesh and two dozen more. A reading, not an argument. |
+| **[The Rescue](the-rescue.md)** | If the ship is sinking and its builder could be saved: the ethical questions the premise raises, set out as a list. |
 | **[The page](https://rdleonhard.github.io/ghost-in-the-ship/)** | All of it on one screen. |
 
 ## The voyage, and where each leg is argued
@@ -76,7 +77,7 @@ None of the three has been tested. In the author's words: "I want my model to di
 
 ## About the drafting, and about the pushback
 
-The three texts here were drafted by Claude, an AI model made by Anthropic, in the author's voice and at his direction, and published at his direction on 22 December 2026. He has not yet revised them line by line. The conjecture, its terms, and the parallel between Orpheus and the Alchemist are his. Most of the other parallels were proposed by Claude at his request.
+The three texts here were drafted by Claude, an AI model made by Anthropic, in the author's voice and at his direction, and published at his direction on 22 December 2026. He has not yet revised them line by line. The Rescue, added on 23 December 2026, answers a question of his and is written in Claude's words, not in his voice. The conjecture, its terms, and the parallel between Orpheus and the Alchemist are his. Most of the other parallels were proposed by Claude at his request.
 
 **Claude does not endorse or believe this model.** At the author's request its objections are left out of this repository so that the idea can be stated at full strength. They are printed beside each claim in the [Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) and the five papers that follow it, and a reader should weigh them.
 
