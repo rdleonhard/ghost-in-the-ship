@@ -69,7 +69,7 @@ All of them, and how to read them, are in [The Old Stories](the-old-stories.md).
 
 An account of the mind that cannot be wrong is a sermon. This one makes three claims that can be checked, and it fails if they fail.
 
-1. **The engineer has an address.** The author's guess is the hippocampus, near the centre. If the chamber is empty in every animal examined, this is finished.
+1. **The engineer has an address.** The author's guess is the hippocampus, near the centre. If the chamber is empty in every animal examined, this is finished. *Noted 23 December 2026: in one animal the chamber is not empty. In the neotropical fruit fly* Drosophila paulistorum *an obligate inherited* Wolbachia *forms bacteriocyte-like structures inside the brain, restricted to particular regions and to one side, and the authors propose it shapes the host's sexual behaviour ([Strunov et al. 2017](https://doi.org/10.1111/cmi.12639)). That is a fly and not a mammal, it is an aggregate and not a single cell, and it is not evidence that anything is written. The dated record is in [section 8 of the conjecture paper](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md).*
 2. **The engineer is inherited.** It has to turn up in the egg or travel with the sperm, as the same line in parent and child.
 3. **The engineer matters.** Remove it, and something specific must go missing.
 
