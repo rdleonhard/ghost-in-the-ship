@@ -15,6 +15,8 @@ Robert Donald Leonhard, J.D., LL.M.
 
 > **This rests on a conjecture that has not been tested.** Leonhard's conjecture is neither proven nor disproven. This repository assumes it and asks what follows. It is a thought experiment and a reading, and it offers no evidence of its own. The evidence, and the objections to it, are in the six biology papers below.
 
+> **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
+
 ## The idea in one breath
 
 Philosophers have reported for three thousand years that there seem to be two of us in here: a body, and someone looking out of it.
